@@ -1,0 +1,19 @@
+{
+  "welcome": "Welcome to AgriTrade",
+  "tagline": "Transparent Agricultural Supply Chain using Blockchain",
+  "get_started": "Get Started",
+  "scan_qr": "Scan QR Code",
+  "verify_product": "Verify Product",
+  "select_role": "Select Your Role",
+  "connect_wallet": "Connect Wallet",
+  "farmer": "Farmer",
+  "distributor": "Distributor",
+  "retailer": "Retailer",
+  "consumer": "Consumer",
+  "register_produce": "Register New Produce",
+  "crop_name": "Crop Name",
+  "quantity": "Quantity (kg)",
+  "price": "Price (ETH per lot)",
+  "processing": "Processing...",
+  "trace": "Trace"
+}
